@@ -32,3 +32,6 @@ google-services.json
 
 # Android Profiling
 *.hprof
+
+# Spec Kit local extension cache (regenerable)
+.specify/extensions/.cache/
