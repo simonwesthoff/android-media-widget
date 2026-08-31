@@ -2,10 +2,10 @@ package de.simonwesthoff.mediawidget.widget
 
 import android.content.Context
 import androidx.compose.runtime.Composable
-import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.unit.dp
 import androidx.glance.GlanceId
 import androidx.glance.GlanceModifier
+import androidx.glance.GlanceTheme
 import androidx.glance.LocalContext
 import androidx.glance.action.clickable
 import androidx.glance.appwidget.GlanceAppWidget
@@ -57,18 +57,20 @@ private fun MediaWidgetContent(context: Context, state: WidgetDisplayState) {
             GlanceModifier.clickable(actionRunCallback<TogglePlaybackAction>())
     }
 
-    Box(
-        modifier = GlanceModifier
-            .fillMaxSize()
-            .background(Color(0xFF1E1E1E))
-            .then(tapModifier)
-            .padding(12.dp),
-        contentAlignment = Alignment.Center,
-    ) {
-        Text(
-            text = state.label(context),
-            style = TextStyle(fontWeight = FontWeight.Medium),
-        )
+    GlanceTheme {
+        Box(
+            modifier = GlanceModifier
+                .fillMaxSize()
+                .background(GlanceTheme.colors.widgetBackground)
+                .then(tapModifier)
+                .padding(12.dp),
+            contentAlignment = Alignment.Center,
+        ) {
+            Text(
+                text = state.label(context),
+                style = TextStyle(color = GlanceTheme.colors.onBackground, fontWeight = FontWeight.Medium),
+            )
+        }
     }
 }
 
