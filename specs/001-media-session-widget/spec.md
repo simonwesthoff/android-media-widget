@@ -100,7 +100,7 @@ As a user, when nothing is currently playing anywhere on my device, I want the w
 
 ## Assumptions
 
-- **Single active session, tie-break by "currently playing"**: When more than one app reports an active media session at the same time, the widget controls the one that is actively playing; if several are simultaneously playing, it controls the most recently started or updated one. No user-facing session picker is in scope for this release.
+- **Single active session, tie-break by "currently playing"**: When more than one app reports an active media session at the same time, the widget controls whichever is actively playing (tie-break: the most recently started or updated one, if several are playing simultaneously). If none of them are currently playing but at least one exists in a paused state, the widget controls the most recently updated paused one instead — so it can be resumed, per User Story 1 Acceptance Scenario 3 — rather than falling back to "no media session". "No media session" is reserved for when no app has any session at all. No user-facing session picker is in scope for this release.
 - **Minimal app scope**: The app itself is limited to checking and requesting the media-session permission (per the project's widget-only-scope principle); it has no other screens, settings, or features in this release.
 - **Home screen only**: The widget targets the standard home screen surface only; lock screen placement is out of scope (and unsupported on current Android versions).
 - **No account/setup beyond the permission**: Beyond granting the one system permission, no sign-in, configuration, or additional setup is required to use the widget.
