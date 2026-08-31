@@ -1,0 +1,11 @@
+<resources>
+    <string name="app_name">Media Widget</string>
+    <string name="permission_missing_title">Notification access needed</string>
+    <string name="permission_missing_body">This app needs notification access to see and control other apps\' media sessions. Grant it in system settings, then come back here.</string>
+    <string name="permission_grant_action">Grant access</string>
+    <string name="permission_granted_body">Notification access is granted. Add the 4x1 widget to your home screen to control playback.</string>
+    <string name="widget_permission_needed">grant permissions to see media</string>
+    <string name="widget_no_media">no media session</string>
+    <string name="widget_play_action">Play</string>
+    <string name="widget_pause_action">Pause</string>
+</resources>
