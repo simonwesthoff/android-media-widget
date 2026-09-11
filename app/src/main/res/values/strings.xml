@@ -8,4 +8,9 @@
     <string name="widget_no_media">no media session</string>
     <string name="widget_play_action">Play</string>
     <string name="widget_pause_action">Pause</string>
+    <string name="widget_unknown_title">Unknown Title</string>
+    <string name="widget_unknown_artist">Unknown Artist</string>
+    <string name="widget_album_art_description">Album art</string>
+    <string name="widget_skip_previous_action">Previous</string>
+    <string name="widget_skip_next_action">Next</string>
 </resources>
